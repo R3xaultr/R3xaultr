@@ -1,12 +1,9 @@
 <p align="center">
-  <img src="FujiwaraChika.gif" width="450" alt="Fujiwara Chika" />
+  <img src="FujiwaraChika.gif" width="450" alt="R3xaul" />
 </p>
 
 <h1 align="center">Hi, I'm R3xaul 👋</h1>
-
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
+<p align="center"><b>Cybersecurity & Bug Bounty Enthusiast • Python & C++ Developer • ESP32 Explorer</b></p>
 
 ---
 
@@ -16,16 +13,9 @@
 - **Hardware / IoT:** Exploring embedded systems and wireless protocols with **ESP32**.
 
 ### 🛠️ Tech Stack
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Git" />
-  <img src="https://shields.io" alt="ESP32" />
-</p>
+`Python` • `C++` • `Linux` • `Git` • `ESP32`
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="165" alt="Top Languages" />
-</p>
+---
+
+### 📌 Featured Project
+- **[pass-sentinel](https://github.com)** — Python CLI tool for password entropy analysis and data breach checking.
