@@ -16,6 +16,3 @@
 `Python` • `C++` • `Linux` • `Git` • `ESP32`
 
 ---
-
-### 📌 Featured Project
-- **[pass-sentinel](https://github.com)** — Python CLI tool for password entropy analysis and data breach checking.
