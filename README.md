@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="confused-bird-bird.gif" width="450" alt="R3xaul" />
+  <img src="confused-bird-bird.gif" width="450" />
 </p>
+<h1 align="center">R3xaul</h1>
+  <p align="center"><i>Profilime hoş geldin</i></p>
 
-<h1 align="center">Hi, I'm R3xaul 👋</h1>
-<p align="center"><b>Cybersecurity & Bug Bounty Enthusiast • Python & C++ Developer • ESP32 Explorer</b></p>
+---
+### Ne var burada
+- Python ile terminalde çalışan işe yarar şeyler yapıyom ve C++ biliyorum
+- Arayüz çizmeye üşendiğim için her şey cli. siyah ekranda akıyo
+- Milleti sahte linklerden, konum sızdırmaktan ve virüslü dosyalardan kurtaran araçlar salıyom buraya kahramanınızım yani
+- Yakında esp32 alıp donanım işlerine de dalıcam inşallah
+
+### kullandıklarım
+`Python` • `C++` • `Linux` •
 
 ---
 
-### 🛡️ Focus Areas
-- **Cybersecurity & Bug Bounty:** Web security, vulnerability research, and automation tools.
-- **Software Development:** Building fast CLI & web security utilities in **Python** and learning low-level systems with **C++**.
-- **Hardware / IoT:** Exploring embedded systems and wireless protocols with **ESP32**.
-
-### 🛠️ Tech Stack
-`Python` • `C++` • `Linux` • `Git` • `ESP32`
-
----
