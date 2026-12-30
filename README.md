@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="FujiwaraChika.gif" width="450" alt="R3xaul" />
+  <img src="confused-bird-bird.gif" width="450" alt="R3xaul" />
 </p>
 
 <h1 align="center">Hi, I'm R3xaul 👋</h1>
