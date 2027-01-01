@@ -6,7 +6,7 @@
 
 ---
 
-### kullandıklarım
+### Bildiklerim
 `Python` • `C++` • `Linux` •
 
 ---
